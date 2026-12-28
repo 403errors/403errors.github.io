@@ -9,7 +9,7 @@ export interface Experience {
 export const experiences: Experience[] = [
     {
         id: 'wipro',
-        role: 'AI Scientist',
+        role: 'AI Researcher',
         company: 'Wipro',
         dateRange: 'March 2026 – Present',
         bullets: [
@@ -32,4 +32,3 @@ export const experiences: Experience[] = [
         ],
     },
 ];
-
