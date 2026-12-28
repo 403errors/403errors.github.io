@@ -28,13 +28,13 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://403errors.github.io'),
   title: {
-    default: 'Sameer Verma | AI Scientist & Systems Architect',
+    default: 'Sameer Verma | AI Researcher & Systems Architect',
     template: '%s | Sameer Verma',
   },
   description:
-    'AI Scientist at Wipro. Specializing in multi-agent reasoning, GraphRAG, and enterprise-grade production AI architectures.',
+    'AI Researcher at Wipro. Specializing in multi-agent reasoning, GraphRAG, and enterprise-grade production AI architectures.',
   keywords: [
-    'Sameer Verma', 'AI Scientist', 'AI Engineer', 'Systems Architect', 'Multi-Agent Systems',
+    'Sameer Verma', 'AI Researcher', 'AI Engineer', 'Systems Architect', 'Multi-Agent Systems',
     'GraphRAG', 'LangGraph', 'ReAct Agents', 'Machine Learning', 'RepoMind', 'EchoTasks',
     'Next.js', 'Python', 'Azure', 'GCP',
   ],
@@ -45,14 +45,14 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://403errors.github.io',
     siteName: 'devsameer',
-    title: 'Sameer Verma | AI Scientist & Systems Architect',
-    description: 'AI Scientist at Wipro. Building multi-agent systems, GraphRAG pipelines, and enterprise AI architectures.',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Sameer Verma — AI Scientist & Systems Architect' }],
+    title: 'Sameer Verma | AI Researcher & Systems Architect',
+    description: 'AI Researcher at Wipro. Building multi-agent systems, GraphRAG pipelines, and enterprise AI architectures.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Sameer Verma — AI Researcher & Systems Architect' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sameer Verma | AI Scientist',
-    description: 'AI Scientist at Wipro. Building multi-agent systems, GraphRAG pipelines, and enterprise AI architectures.',
+    title: 'Sameer Verma | AI Researcher',
+    description: 'AI Researcher at Wipro. Building multi-agent systems, GraphRAG pipelines, and enterprise AI architectures.',
     images: ['/og-image.png'],
   },
   robots: {
@@ -75,7 +75,7 @@ const personSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Sameer Verma',
-  jobTitle: 'AI Scientist & Systems Architect',
+  jobTitle: 'AI Researcher & Systems Architect',
   url: 'https://403errors.github.io',
   email: 'pieisnot22by7@gmail.com',
   sameAs: ['https://github.com/403errors', 'https://linkedin.com/in/127001-sameer'],
